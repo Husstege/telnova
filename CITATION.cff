@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "TelNova v0.4: a synthetic telecom customer database"
+type: dataset
+version: "0.4"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Husstege"
+    given-names: Emil
+license: CC-BY-4.0
+url: "https://v-sec.nl"
+abstract: "TelNova v0.4 is a synthetic customer table of 6,200,000 customers with 58 columns and 390,337,645 linked invoice lines of a fictitious telecom provider. All identifiers are unusable by design: BSNs fail the 11-test, IBANs carry the bank code TEST and fail mod 97, phone numbers are marked TEST- and have 11 digits, e-mail addresses use reserved domains and IMEIs are in the test range with a failing check digit. Names and addresses are realistic and can by chance match real ones. It is the reference input of the V-SEC experiments E55 and E56."
+keywords:
+  - synthetic data
+  - test data
+  - telecom
+  - encryption benchmark
+  - V-SEC

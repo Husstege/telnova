@@ -1,0 +1,5 @@
+2f756f940ff9ea17e0374d6d1698b0c2878fa565867a206a358365458fa036a7  telnova-v0.4-customers.parquet
+f38d1fc683c43547d137cf07673cbf315ea0505c600e0fe9a19c080e8fd3a69c  telnova-v0.4-invoice-lines.parquet
+dee521092e1d7a515199e40938be399934f7a42550b650f17f75b63266ab9a19  telnova-v0.4-invoice-lines.parquet.part1
+fed490a466603096981963dd8f3c1ecdd7bcd4ec6778c3c6d91db36211617758  telnova-v0.4-invoice-lines.parquet.part2
+1dcfe2d06391788549616dbf025faa269c837b1c6b309e1283667c3e36695b29  telnova-v0.4-invoice-lines.parquet.part3

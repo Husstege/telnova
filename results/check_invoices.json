@@ -1,0 +1,30 @@
+{
+ "duckdb": "2.0.1",
+ "columns": [
+  "factuur_id",
+  "factuur_nummer",
+  "customer_id",
+  "factuur_datum",
+  "vervaldatum",
+  "periode_jaar",
+  "periode_maand",
+  "regel_type",
+  "omschrijving",
+  "aantal",
+  "bedrag_excl_btw",
+  "btw_percentage",
+  "bedrag_incl_btw",
+  "status_betaling"
+ ],
+ "rows": 390337645,
+ "distinct_descriptions": 564,
+ "descriptions_with_9plus_digits": 0,
+ "phone_like": 0,
+ "iban_like": 0,
+ "email_like": 0,
+ "postcode_like": 0,
+ "max_description_length": 53,
+ "invoice_numbers_off_pattern": 0,
+ "description_templates_after_masking_digits": 218,
+ "invoice_customer_ids_not_in_customers": 0
+}

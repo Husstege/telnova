@@ -1,0 +1,32 @@
+{
+ "columns": 58,
+ "rows": 6200000,
+ "distinct_ids": 6200000,
+ "first": "00000001",
+ "last": "06200000",
+ "ids_consecutive": true,
+ "email_not_reserved": 0,
+ "imei_not_test_range": 0,
+ "bsn_valid": 0,
+ "bsn_not_9_digits": 0,
+ "iban_valid": 0,
+ "iban_not_test": 0,
+ "phone_unmarked": 0,
+ "phone_not_11_digits": 0,
+ "imei_valid": 0,
+ "max_bytes": {
+  "iban": 22,
+  "telefoon": 17,
+  "naam": 128,
+  "openstaand_bedrag": 7,
+  "email": 127,
+  "restricted_json": 613
+ },
+ "kit_slots_bytes": {
+  "openstaand_bedrag": 18,
+  "iban": 26,
+  "naam": 138,
+  "telefoon": 18,
+  "restricted_json": 674
+ }
+}

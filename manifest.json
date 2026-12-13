@@ -1,0 +1,41 @@
+{
+  "edition": "TelNova v0.4 public synthetic tables",
+  "publisher": "V-SEC by Emil Husstege",
+  "date": "2026-12-13",
+  "files": [
+    {
+      "file": "telnova-v0.4-customers.parquet",
+      "rows": 6200000,
+      "columns": 58,
+      "bytes": 493402598,
+      "sha256": "2f756f940ff9ea17e0374d6d1698b0c2878fa565867a206a358365458fa036a7"
+    },
+    {
+      "file": "telnova-v0.4-invoice-lines.parquet",
+      "rows": 390337645,
+      "columns": 14,
+      "bytes": 4335793291,
+      "sha256": "f38d1fc683c43547d137cf07673cbf315ea0505c600e0fe9a19c080e8fd3a69c",
+      "parts": [
+        {
+          "file": "telnova-v0.4-invoice-lines.parquet.part1",
+          "bytes": 1572864000,
+          "sha256": "dee521092e1d7a515199e40938be399934f7a42550b650f17f75b63266ab9a19"
+        },
+        {
+          "file": "telnova-v0.4-invoice-lines.parquet.part2",
+          "bytes": 1572864000,
+          "sha256": "fed490a466603096981963dd8f3c1ecdd7bcd4ec6778c3c6d91db36211617758"
+        },
+        {
+          "file": "telnova-v0.4-invoice-lines.parquet.part3",
+          "bytes": 1190065291,
+          "sha256": "1dcfe2d06391788549616dbf025faa269c837b1c6b309e1283667c3e36695b29"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "duckdb": "2.0.1"
+  }
+}
